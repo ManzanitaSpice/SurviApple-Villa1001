@@ -1,0 +1,71 @@
+playerHeadFont: minecraft:chatty_heads
+nicknames:
+  useDisplayName: true
+  maxLength: 32
+  countTagsInLength: false
+  nickNameOtherPrefix: '@'
+chat:
+  disableChatSigning: true
+  commandSpyFormat: '<gold><chatty_nickname>: '
+  # Valid formats: STRIKETHROUGH, CENSOR, DELETE, BLOCK
+  # STRIKETHROUGH: Replaces filtered words with a strikethrough
+  # CENSOR: Replaces filtered words with a censor
+  # DELETE: Deletes filtered words
+  # BLOCK: Blocks filtered words from being sent
+  filters:
+    - pattern: ""
+      format: STRIKETHROUGH
+  formatURLs: true
+  urlReplacements:
+    - pattern: ^https:\/\/cdn\.discordapp\.com\/attachments\/[^\/]+\/[^\/]+\.png\?.*$
+      replacement: '[Discord Image]'
+    - pattern: ^https:\/\/cdn\.discordapp\.com\/attachments\/[^\/]+\/[^\/]+\.mp4\?.*$
+      replacement: '[Discord Video]'
+    - pattern: youtube.com
+      replacement: '[YouTube]'
+ping:
+  enabledChannels: []
+  defaultPingSound: block.amethyst_block.place
+  alternativePingSounds: []
+  pingVolume: 1.0
+  pingPitch: 1.0
+  pingPrefix: '@'
+  clickToReply: true
+  pingReceiveFormat: <yellow><b>
+  pingSendFormat: <i>
+join:
+  enabled: true
+  firstJoin:
+    enabled: true
+leave:
+  enabled: true
+proxy:
+  discordSrvChannelID: Global
+  proxyToDiscord: true
+privateMessages:
+  enabled: true
+  proxy: true
+  messageReplyTime: 5m
+  messageSendFormat: '<gold>You -> <chatty_nickname>: '
+  messageReceiveFormat: '<gold><chatty_nickname> -> You: '
+  messageSendSound: ""
+  messageReceivedSound: ""
+channels:
+  global:
+    channelType: GLOBAL
+    permission: ""
+    logToConsole: true
+    proxy: false
+    discordsrv: true
+    messageDeletion:
+      enabled: true
+      position: PREFIX
+      format: <gray>[<red>X</red>]</gray>
+      notifyStaff: true
+      logDeletedMessages: true
+    isDefaultChannel: false
+    isStaffChannel: false
+    format: ""
+    messageColor: white
+    channelRadius: 0
+    channelAliases: []

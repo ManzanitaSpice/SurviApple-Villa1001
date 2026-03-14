@@ -1,0 +1,43 @@
+sections:
+  - name: section1
+    region:
+      start: 0,0,0
+      end: 1000,256,1000
+    world: world
+    refTop: 0, 0, 0
+    # refBottom should connect to the refTop of the next section.
+    refBottom: 0, 16, 0
+  - name: section2
+    region:
+      start: 1000,0,0
+      end: 2000,256,1000
+    world: world
+    refTop: 1000, 240, 0
+    # refBottom should connect to the refTop of the next section.
+    refBottom: 2000, 16, 0
+# The damage players will take when outside a managed section.
+damageOutsideSections: 1.0
+# Worlds which shouldn't damage players when outside of a section.
+damageExcludedWorlds: []
+fall:
+  # The maximum safe falling distance, after which players will start taking damage. Set to -1 to disable falling damage
+  maxSafeDist: -1.0
+  # The multiplier for damage taken while falling. Set to 0 to deal consistent damage.
+  fallDistanceDamageScaler: 0.01
+  # The minimum damage to deal.
+  startingDamage: 1.0
+  # How often to damage players in ticks
+  hitDelay: 500ms
+  # Whether to spawn cloud particles when the player is being damaged.
+  spawnParticles: true
+time:
+  # How often to synchronize time between worlds
+  updateInterval: 30m
+  # The main synchronization world. Other worlds will get synchronized based on the time in this world.
+  mainWorld: world
+  # The worlds where time should be synchronized with the mainWorld. Optionally specify a time offset (leave 0 if no offset is desired)
+  syncedWorlds:
+    world: 0
+bedrockBlockingInvalidTeleport: true
+worlds:
+  - world

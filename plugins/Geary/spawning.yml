@@ -1,0 +1,23 @@
+# Default per player spawn cap limit when not explicitly set in playerCaps
+defaultCap: 10
+# The maximum number of mobs around each palyer per spawn category.
+playerCaps:
+  flying: 10
+  hostile: 70
+  passive: 10
+  water: 10
+# Options about the spawn range of mobs around each player
+range:
+  maxDistance: 64
+  minDistance: 16
+  maxVerticalDistance: 32
+  # Radius around the player to count mob categories for spawn caps.
+  playerCapRadius: 128
+  # Radius to count nearby mobs for the maxNearby condition.
+  defaultNearbyRange: 128.0
+# The delay between each spawning-task run
+spawnDelay: 50ms
+# How often should each spawn category, attempt spawns. The higher a value, the more time between spawn attempts.
+runTimes: {}
+# How many times to try and find a valid spawn position around a player before giving up.
+maxSpawnAttemptsPerPlayer: 10
